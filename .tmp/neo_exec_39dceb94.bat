@@ -1,0 +1,1 @@
+cd "g:\NEO Projects\Multi-Hop Reasoning with GraphRAG and Neo4j" && echo "=== Project Structure ===" && dir /b && echo "" && echo "=== Source Files ===" && dir /b src\ && echo "" && echo "=== Data Files ===" && dir /b data\ && echo "" && echo "=== Test Files ===" && dir /b test_suite\

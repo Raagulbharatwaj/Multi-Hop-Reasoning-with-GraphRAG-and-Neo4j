@@ -1,0 +1,1 @@
+cd "g:\NEO Projects\Multi-Hop Reasoning with GraphRAG and Neo4j" && dir /s /b *.py *.md *.yml *.txt *.env .gitignore 2>nul | findstr /v __pycache__

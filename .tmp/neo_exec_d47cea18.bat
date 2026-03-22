@@ -1,0 +1,1 @@
+cd "g:\NEO Projects\Multi-Hop Reasoning with GraphRAG and Neo4j" && python -m py_compile src/config.py src/models.py src/extractor.py src/neo4j_client.py src/query_generator.py src/cli.py data/sample_docs.py
