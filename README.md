@@ -1,5 +1,7 @@
 # GraphRAG Pipeline for OS Process Management
 
+### Made With NEO Agent
+
 A GraphRAG (Graph Retrieval-Augmented Generation) pipeline that facilitates complex multi-hop reasoning over dense system programming documentation, specifically targeting OS process management concepts like process trees, fork(), and wait() system calls.
 
 ## Overview
